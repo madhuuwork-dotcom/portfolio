@@ -564,7 +564,7 @@ addEventListener('scroll',kick,{passive:true});addEventListener('resize',size);d
 </main>
 
 <section class="end" id="talk" aria-label="Contact"><div class="w"><h2>Everyone here had a question. What’s yours?</h2>
-<a class="btn" href="mailto:madhuu.work@gmail.com?subject=Kashi%2B%20case%20study%3A%20a%2020-minute%20call&body=Hi%20Madhu%2C%0A%0AI%20read%20your%20Kashi%2B%20case%20study.%20Can%20we%20talk%20for%2020%20minutes%3F%0A%0ATimes%20that%20work%20for%20me%3A%0A" target="_blank" rel="noopener">Ask me on a 20-minute call</a>
+<a class="btn" href="https://calendly.com/madhuu-work/30min" target="_blank" rel="noopener" data-book>Book a 20-minute call</a>
 <p class="ways"><button id="cp" title="Copy my email">madhuu.work@gmail.com</button><a href="https://www.linkedin.com/in/madhuuu/" target="_blank" rel="noopener">LinkedIn</a><a href="https://drive.google.com/drive/folders/1URNk7uWNiovt5n7eB5KbLvcxYHx3DncJ" target="_blank" rel="noopener">Resume</a></p></div>
 <picture><source media="(max-width:700px)" srcset="media/52.webp"><img src="media/53.webp" width="2400" height="1180" loading="lazy" alt="Night at Sir Sunderlal Hospital. The family who once came on the wrong day walks in with their bag and slip. The woman in yellow says: This time, we know the day. Beside them stands Dr. Kamlesh Chouhan, founder of Kashi+, who says: Madhu brings unusual clarity to ambiguous product problems."></picture>
 <blockquote>“Madhu brings unusual clarity to ambiguous product problems.”<cite>Dr. Kamlesh Chouhan, founder of Kashi+</cite></blockquote></section>
@@ -647,4 +647,5 @@ if(!calm){const r=$('#reel'),l=r.firstElementChild;let q=0;const f=()=>{q=0;cons
 
 $('#cp').onclick=async e=>{const b=e.currentTarget,m='madhuu.work@gmail.com';let ok=true;try{await navigator.clipboard.writeText(m)}catch(_){const t=D.createElement('textarea');t.value=m;D.body.append(t);t.select();ok=D.execCommand('copy');t.remove()}b.textContent=ok?'Email copied':m;setTimeout(()=>b.textContent=m,2400)};
 </script>
+<script src="../book.js" defer></script>
 </body></html>

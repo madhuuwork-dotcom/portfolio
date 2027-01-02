@@ -228,6 +228,7 @@ nav.dk{background:#1f060bfa!important;color:var(--ink)!important}nav.dk::before{
 @media(max-width:820px){.rs-g{grid-template-columns:minmax(0,1fr)}.sheet header::before{right:-16%;top:38%;width:46vw}.sheet header p{max-width:13em}.wrap .case h3{font-size:42px}.case small b{font-size:31px}.wrap .case .ln{margin-top:26px}}
 /* the whole card is the link: sits over the preview, under its pause button */
 .case .hit{position:absolute;inset:0;z-index:2}.wrap .case:has(.hit:hover) .ln a:first-child{transform:translateY(-2px);box-shadow:0 12px 26px -10px #0009}
+#contact .go a.btn{padding:0 26px}
 </style>
 <section id="work"><div class="wrap"><h2>The work</h2><div class="deck">
  <article class="case"><div class="cov k loop" role="group" aria-label="Kashi+ in use: it opens on a quiet river, Home follows the time of day, and online booking shows every step first. Sample content" data-t="2600,2300,2000,2600,3800" data-l="0,1,1,1,2" data-tap="|||23 62.5|"><ol><li>It opens on a quiet river</li><li>Home follows the time of day</li><li>Booking, explained step by step</li></ol><a class="hit" href="kashi/" tabindex="-1" aria-hidden="true"></a><div class="mob"><div class="scr"><img src="img/k-boat.webp" alt="" loading="lazy"><img src="img/k-dawn.webp" alt="" loading="lazy"><img src="img/k-dusk.webp" alt="" loading="lazy"><img src="img/k-night.webp" alt="" loading="lazy"><img src="img/k-slip.webp" alt="" loading="lazy"><i class="tap"></i></div></div></div><div><h3>Patients paid to ask what the app already knew.</h3><small><b>Kashi+</b>Hospital app. Sole product designer.</small><div class="ln"><a href="kashi/">Read the case study</a></div></div></article>
@@ -247,7 +248,7 @@ nav.dk{background:#1f060bfa!important;color:var(--ink)!important}nav.dk::before{
 <h4>Skills</h4><p>Product and systems thinking, interaction design, information architecture, design systems, prototyping, usability testing, accessibility, agentic UX, branding.</p>
 <h4>Tools</h4><p>Figma, FigJam, Photoshop, Illustrator, Spline.</p>
 <h4>Education</h4><article><h5>IIT (BHU) Varanasi</h5><p>Integrated dual degree, Industrial Chemistry, 2025. 80.1%.</p></article></div></div></div></div></section>
-<section id="contact"><div class="sun"></div><div class="wtr"></div><div class="sail" role="img" aria-label="Madhu waving from the boat"></div><div class="wrap"><h2>Have a product knot to untangle? Let’s talk.</h2><p class="now">I’m choosing my next full-time team, and taking on a few freelance projects.</p><div class="go"><button class="btn" id="copy">Copy my email</button><a href="mailto:madhuu.work@gmail.com">madhuu.work@gmail.com</a><a href="https://www.linkedin.com/in/madhuuu/">LinkedIn</a><a href="#resume">Resume</a></div><small>Designed and built by me, with AI and a lot of curiosity.</small></div></section>
+<section id="contact"><div class="sun"></div><div class="wtr"></div><div class="sail" role="img" aria-label="Madhu waving from the boat"></div><div class="wrap"><h2>Have a product knot to untangle? Let’s talk.</h2><p class="now">I’m choosing my next full-time team, and taking on a few freelance projects.</p><div class="go"><a class="btn" href="https://calendly.com/madhuu-work/30min" target="_blank" rel="noopener" data-book>Book a call</a><a href="mailto:madhuu.work@gmail.com">madhuu.work@gmail.com</a><a href="https://www.linkedin.com/in/madhuuu/">LinkedIn</a><a href="#resume">Resume</a></div><small>Designed and built by me, with AI and a lot of curiosity.</small></div></section>
 </main>
 <dialog id="gp" aria-labelledby="gpt"><form method="dialog"><button aria-label="Close"><svg viewBox="0 0 20 20"><path d="M4 4l12 12M16 4L4 16"/></svg></button></form><h3 id="gpt">Vyaya is invite-only for now.</h3><p>It’s in closed testing on Google Play. Send me your Gmail address and I’ll add you.</p><div class="row"><a class="btn" href="mailto:madhuu.work@gmail.com?subject=Vyaya%20invite&amp;body=Hi%20Madhu%2C%20please%20add%20this%20Gmail%20to%20Vyaya%3A%20">Ask for an invite</a><a class="btn" href="https://play.google.com/store/apps/details?id=com.vyaya.app" target="_blank" rel="noopener">I already have one</a></div></dialog>
 
@@ -598,7 +599,7 @@ if(!calm&&'IntersectionObserver'in window){const o=new IntersectionObserver(es=>
 
 // when Vyaya is open to everyone on Google Play, change this 0 to 1 and the buttons go straight to the store
 const PLAY_OPEN=0;$$('.gplay').forEach(a=>{a.target='_blank';a.rel='noopener';if(!PLAY_OPEN)a.addEventListener('click',e=>{e.preventDefault();play(0);$('#gp').showModal()})});$('#gp').addEventListener('click',e=>{if(e.target.id==='gp')e.target.close()});
-$('#copy').onclick=e=>navigator.clipboard.writeText('madhuu.work@gmail.com').then(()=>e.target.textContent='Copied',()=>e.target.textContent='madhuu.work@gmail.com');
+
 /* ---------- begin: the curtain waits for the first pictures, but not for long */
 // always open on the film, never where the last visit ended. Coming back from a case study is the exception
 let touched=performance.getEntriesByType?.('navigation')[0]?.type==='back_forward';const atTop=()=>{if(!touched&&scrollY)scrollTo(0,0)};
@@ -614,4 +615,5 @@ let shyT=0,openAt=0;const shy=e=>{const n=e.timeStamp,run=n-shyT<180&&n-cameIn<4
 if(touched)enter(0);
 if(meE.complete)soon(stampMe);else meE.addEventListener('load',()=>soon(stampMe));for(const l of pim)l[1].addEventListener('load',()=>{clearTimeout(reflect.t);reflect.t=setTimeout(reflect,200)});$$('.ph>img').forEach(i=>i.decode?.().catch(()=>{}));document.fonts?.ready.then(()=>{fk='';kick()});
 }
-</script></body></html>
+</script><script src="book.js" defer></script>
+</body></html>
